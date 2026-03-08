@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mid-Build | My Campus Story</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Playfair+Display:ital,wght@0,600;1,600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            background-color: #050505; 
+            color: #e5e5e5; 
+            font-family: 'Outfit', sans-serif; 
+            overflow-x: hidden; 
+        }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-mono { font-family: 'JetBrains Mono', monospace; }
+        
+        section { 
+            min-height: 100vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            padding: 4rem 1.5rem; 
+        }
+        
+        .reveal { opacity: 0; transform: translateY(40px); }
+
+        .timeline-line { 
+            position: fixed; 
+            left: 50px; 
+            top: 0; 
+            width: 1px; 
+            height: 100%; 
+            background: rgba(255,255,255,0.05); 
+            z-index: -1; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="timeline-line"></div>
+
+    <section class="text-center relative">
+        <div class="reveal">
+            <span class="font-mono text-blue-500 tracking-[0.3em] uppercase text-xs mb-4 block">SYSTEM STATUS: 50% COMPILED</span>
+            <h1 class="text-6xl md:text-9xl font-serif mb-6 italic">The Mid-Build.</h1>
+            <p class="text-gray-500 max-w-xl mx-auto leading-relaxed font-light">
+                Two years of chaos behind me. Two years of craft ahead. 
+                This is the story of a CSE student standing at the horizon.
+            </p>
+            <div class="mt-24 font-mono text-[10px] text-blue-500/50 flex flex-col items-center gap-2">
+                <span>SCROLL TO VIEW THE LOGS</span>
+                <div class="w-[1px] h-12 bg-gradient-to-b from-blue-500 to-transparent"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[#080808]">
+        <div class="max-w-4xl w-full reveal">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="font-mono text-gray-600">01</span>
+                <div class="h-[1px] w-12 bg-gray-800"></div>
+                <span class="font-mono text-xs uppercase tracking-widest text-gray-500">THE FRESHER YEAR</span>
+            </div>
+            <h2 class="text-5xl md:text-7xl font-serif mb-10 italic text-blue-400/80">Hello, Anxiety.</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-6 text-gray-400">
+                    <p>I remember the first day. That 10kg backpack felt like it was filled with lead, not textbooks. I walked into the CSE block thinking I’d be building AI by lunch. Instead, I spent three days trying to understand why my semi-colon was "unexpected."</p>
+                    <p class="italic">"Everyone looks like they know what they’re doing," I wrote in my notes. I didn't realize we were all just performing a collective act of 'fake it till you make it.'</p>
+                </div>
+                <div class="bg-white/[0.02] p-8 border border-white/5 rounded-xl">
+                    <p class="font-mono text-xs text-blue-500 mb-4">// Lesson_01</p>
+                    <p class="text-xl font-serif italic text-white leading-relaxed">"In the first year, you don't study Engineering. You study how to survive the realization that you know nothing."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[#0a0a0a] border-y border-white/5">
+        <div class="max-w-4xl w-full reveal">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="font-mono text-blue-500 font-bold">02</span>
+                <div class="h-[1px] w-12 bg-blue-500/30"></div>
+                <span class="font-mono text-xs uppercase tracking-widest text-blue-500">THE SOPHOMORE STRUGGLE</span>
+            </div>
+            <h2 class="text-5xl md:text-7xl font-serif mb-10">The Core of the Storm.</h2>
+            
+            <div class="space-y-12">
+                <p class="text-2xl md:text-3xl font-light text-gray-300 leading-relaxed italic border-l-2 border-blue-500 pl-8">
+                    "Currently here. Where DBMS queries are longer than my sleep cycles and OS Lab feels like a personal vendetta against my brain."
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="p-6 bg-blue-500/5 rounded-lg border border-blue-500/10">
+                        <span class="font-mono text-[10px] text-blue-400">STATUS: RECURSIVE</span>
+                        <p class="mt-4 text-sm text-gray-400">Semester 4 isn't just a grade. It's a test of character. It's when the "Hello World" magic fades and the real engineering begins.</p>
+                    </div>
+                    <div class="p-6 bg-red-500/5 rounded-lg border border-red-500/10">
+                        <span class="font-mono text-[10px] text-red-400">STATUS: OVERLOAD</span>
+                        <p class="mt-4 text-sm text-gray-400">The mid-night library sessions where we question our life choices over a stack of ER diagrams and cold cafeteria tea.</p>
+                    </div>
+                    <div class="p-6 bg-emerald-500/5 rounded-lg border border-emerald-500/10">
+                        <span class="font-mono text-[10px] text-emerald-400">STATUS: EVOLVING</span>
+                        <p class="mt-4 text-sm text-gray-400">But something changed. I stopped asking 'Is this hard?' and started asking 'How does this work?'</p>
+                    </div>
+                </div>
+
+                <p class="text-center font-serif text-2xl md:text-3xl text-white italic py-12 uppercase tracking-widest leading-relaxed">
+                    "A SOPHOMORE IS JUST A FRESHER WHO FINALLY LEARNED HOW TO GOOGLE PROPERLY."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[#0d0d0d]">
+        <div class="max-w-4xl w-full reveal">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="font-mono text-emerald-500">03</span>
+                <div class="h-[1px] w-12 bg-emerald-500/30"></div>
+                <span class="font-mono text-xs uppercase tracking-widest text-emerald-500">THE UPCOMING MISSION</span>
+            </div>
+            <h2 class="text-5xl md:text-7xl font-serif mb-10 italic text-emerald-400">Optimizing the Vision.</h2>
+            
+            <div class="grid md:grid-cols-5 gap-12 items-center">
+                <div class="md:col-span-3 space-y-6 text-gray-400">
+                    <p>I have two years left. Two years to move from 'learning' to 'building.' This is where the syntax becomes secondary and the solutions become the priority. Hackathons, internships, and the first taste of professional blood.</p>
+                    <p class="text-white text-lg font-light">The fear is still there, but it's different now. It's not the fear of failing; it's the excitement of what I can actually create.</p>
+                </div>
+                <div class="md:col-span-2">
+                    <div class="p-8 bg-black/50 border border-emerald-500/20 rounded-2xl text-center shadow-[0_0_20px_rgba(16,185,129,0.1)]">
+                        <p class="font-mono text-emerald-500 text-4xl mb-2">++Grit;</p>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest">SKILL DEVELOPMENT PHASE</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white text-black">
+        <div class="max-w-4xl w-full reveal text-center">
+            <span class="font-mono text-black/40 text-sm tracking-widest uppercase">THE EXIT POINT</span>
+            <h2 class="text-6xl md:text-9xl font-serif mt-10 mb-10 italic">Seniority.</h2>
+            
+            <div class="max-w-2xl mx-auto space-y-8">
+                <p class="text-xl leading-relaxed text-gray-800">
+                    Two years from now, I want to walk out of those gates not just with a degree, but with a legacy. I want to look back at that confused kid in Year 1 and say: <span class="italic font-bold">"We did it. We compiled."</span>
+                </p>
+                
+                <div class="h-[1px] w-24 bg-black/10 mx-auto my-12"></div>
+                
+                <p class="font-serif text-3xl italic leading-relaxed">"We spent four years debugging our code, only to realize the code was debugging us."</p>
+                
+                <p class="font-mono text-[10px] mt-24 opacity-40 uppercase tracking-[0.4em]">TO BE CONTINUED... (2026 - 2028)</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Reveal animations for each section
+        document.querySelectorAll('.reveal').forEach((el) => {
+            gsap.to(el, {
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 85%",
+                    toggleActions: "play none none reverse"
+                },
+                opacity: 1,
+                y: 0,
+                duration: 1.2,
+                ease: "power4.out"
+            });
+        });
+    </script>
+</body>
+</html>
